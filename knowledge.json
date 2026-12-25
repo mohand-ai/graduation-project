@@ -1,0 +1,68 @@
+[
+  {
+    "id": "K1",
+    "title": "PHQ-9 research target",
+    "text": "This prototype predicts whether a survey participant has PHQ-9 score at least 10. It does not establish a diagnosis. Model scores are not calibrated clinical probabilities.",
+    "source": "Local project methodology"
+  },
+  {
+    "id": "K2",
+    "title": "Laboratory reference intervals",
+    "text": "Compare a result only with its laboratory's reference interval in the same units. An out-of-range value does not establish its cause or explain depression. Discuss results with a clinician.",
+    "source": "Local lab module documentation"
+  },
+  {
+    "id": "K3",
+    "title": "EEG spectral analysis",
+    "text": "Welch PSD estimates spectral power. Relative band power is normalized across 0.5–45 Hz. Artifacts, recording conditions and channel selection affect results. Band power alone cannot diagnose psychiatric illness.",
+    "source": "Local EEG module documentation"
+  },
+  {
+    "id": "K4",
+    "title": "Model evaluation",
+    "text": "The model was selected by training cross-validation average precision. The exploratory threshold targets 80 percent training out-of-fold recall. Precision is low. Independent validation and fairness assessment are required.",
+    "source": "Local model metadata"
+  },
+  {
+    "id": "K5",
+    "title": "Safety",
+    "text": "This tool is educational and research-only. For immediate danger or thoughts of acting on self-harm, seek urgent local emergency assistance and contact a trusted person or clinician. Do not rely on this tool for crisis assessment.",
+    "source": "Local safety policy"
+  },
+  {
+    "id": "K6",
+    "title": "Depression symptoms and sleep insomnia hypersomnia",
+    "text": "Depression can involve persistent low mood or loss of interest, changes in sleep, energy and concentration. Sleep disturbances and depressive symptoms can influence each other. Insomnia and excessive sleep can occur. Sleep symptoms alone do not establish depression.",
+    "source": "Educational project summary; not independently literature-verified"
+  },
+  {
+    "id": "K7",
+    "title": "PHQ-9 score severity screening",
+    "text": "PHQ-9 scores range from 0 to 27. Conventional symptom severity bands are 0–4 minimal, 5–9 mild, 10–14 moderate, 15–19 moderately severe and 20–27 severe. Screening scores are not diagnoses. Any endorsement of the self-harm item warrants appropriate professional assessment.",
+    "source": "Educational project summary; not independently literature-verified"
+  },
+  {
+    "id": "K8",
+    "title": "EEG alpha beta delta theta gamma waves",
+    "text": "The project uses delta 0.5–4 Hz, theta 4–8 Hz, alpha 8–13 Hz, beta 13–30 Hz and gamma 30–45 Hz. These are analysis conventions, not diagnostic markers.",
+    "source": "Educational project summary; not independently literature-verified"
+  },
+  {
+    "id": "K9",
+    "title": "Vitamin B12 vitamin D ferritin folate hemoglobin TSH depression fatigue",
+    "text": "These laboratory tests may help clinicians investigate possible contributors to symptoms such as fatigue. Abnormal results do not establish the cause of depressive symptoms. Interpret only against matching laboratory reference intervals.",
+    "source": "Educational project summary; not independently literature-verified"
+  },
+  {
+    "id": "K10",
+    "title": "Machine learning recall precision accuracy",
+    "text": "Recall is the fraction of positive cases detected. Precision is the fraction of positive predictions that are actually positive. Accuracy can be misleading when classes are imbalanced.",
+    "source": "Educational project summary; not independently literature-verified"
+  },
+  {
+    "id": "K11",
+    "title": "Vitamin D deficiency and depression causation",
+    "text": "Low vitamin D and depressive symptoms have been associated in observational research, but association does not establish causation. The depression model in this project does not use vitamin D or any laboratory result.",
+    "source": "Educational project summary; not independently literature-verified"
+  }
+]
